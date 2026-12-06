@@ -65,7 +65,7 @@ export const corporateClients = [
 export const homeProjects = [
   {
     id: 1,
-    title: " MODERN KITCHEN INTERIOR",
+    title: " Fly Dubai",
     subtitle:
       "Design a cozy, clean, and family-friendly kitchen that blends comfort, style, and functionality perfectly.",
     // subtitle:
@@ -75,7 +75,7 @@ export const homeProjects = [
   },
   {
     id: 2,
-    title: " MODULAR OFFICE SETUP FOR SMART WORKSPACE",
+    title: " EGA",
     subtitle:
       "Upgrade your workspace with modular office solutions that balance aesthetics, productivity, and employee well-being",
    
@@ -87,7 +87,7 @@ export const homeProjects = [
   },
   {
     id: 3,
-  title: "SHOP INTERIOR DESIGN",
+  title: "logo",
  subtitle:
     "Create an inviting shopping experience with stylish, efficient shop interiors designed to boost your brand and customer comfort",
 
@@ -100,7 +100,7 @@ export const homeProjects = [
   },
   {
     id: 5,
-    title: "KINDERGARTEN INTERIOR",
+    title: "Mapple Bear",
     subtitle:
       "Design a vibrant and safe kindergarten space that fosters creativity and learning for young minds.",
     // subtitle:
@@ -110,14 +110,15 @@ export const homeProjects = [
   },
   {
   id: 3,
-    title: "Reception Area",
+    title: "Trip.com",
+    subtitle:"working area",
     image: "/assets/tripwork2.jpeg",
 },
   {
-        title: "Custom Interior Design",
+        title: "h e i",
         description: "Designing unique and personalized interior spaces.",
        
-        image: "/assets/alsaif6.jpeg",
+        image: "/assets/hei.jpeg",
       },
       {
         title: "Office Space",
@@ -143,17 +144,17 @@ export const portfolio = [
   {
     id: 1,
     title: "Kiosk Design",
-    image: "/assets/mdrn3.jpeg",
+    image: "/assets/kiosk.jpeg",
   },
    {
     id: 2,
-    title: "Modern Kitchen Interior",
-    image: "/assets/k1.jpeg",
+    title: "Office Pantry",
+    image: "/assets/int1.jpeg",
   },
   {
     id: 3,
-    title: "Reception Area",
-    image: "/assets/flyrec.jpeg",
+    title: "Office space",
+    image: "/assets/int2.jpeg",
   },
  
   {
@@ -268,17 +269,17 @@ export const categoryData =
        {
           title: "Workstation",
           description: "Designing functional and stylish office environments.",
-          image: "/assets/offi1.jpeg",
+          image: "/assets/off1.jpeg",
         },
         {
           title: "Smart Cabin",
           description: "Designing functional and stylish office environments.",
-          image: "/assets/offi3.jpeg",
+          image: "/assets/int2.jpeg",
        },
         {
-          title: "Mini Meeting Space",
+          title: "office pantry",
           description: "Designing functional and stylish office environments.",
-          image: "/assets/offi4.jpeg",
+          image: "/assets/int1.jpeg",
        },
         {
           title: "Mini Meeting Space",
@@ -349,6 +350,11 @@ export const categoryData =
       title: "Customer Lounge",
       description: "Visualizing spaces with advanced 3D modeling techniques.",
       image: "/assets/custmrlong.jpeg",
+    },
+    {
+      title: "Kiosk ",
+      description: "Visualizing spaces with advanced 3D modeling techniques.",
+      image: "/assets/kiosk.jpeg",
     },
      ],
      Shop:[

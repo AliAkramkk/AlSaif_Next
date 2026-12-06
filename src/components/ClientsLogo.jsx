@@ -3,7 +3,7 @@ import {corporateClients} from '../data/clientsData';
 
 const ClientsLogo = () => {
   return (
-    <div className="bg-gray-100 py-8 lg:mb-14 m-2">
+    <div className="bg-[#e6f0ec] py-8 lg:mb-14 md:m-24">
     <div className="flex items-center mb-4 px-5">
   <h2 className="text-gray-400 text-xs uppercase font-thin tracking-widest mr-2">
     Corporate&nbsp;&nbsp;Clients
