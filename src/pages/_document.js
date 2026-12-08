@@ -7,7 +7,7 @@ export default function Document() {
         {/* ✅ Favicon */}
         {/* <link rel="icon" href="/favicon.ico" /> */}
         {/* Optional: support more formats */}
-        <link rel="icon" type="image/png" href="/assets/logo.png" />
+        <link rel="icon" type="image/png" href="/assets/logo1.png" />
  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="true" />
   <link 

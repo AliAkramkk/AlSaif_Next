@@ -160,8 +160,8 @@ export default function HomePage() {
 
 {/* HERO — AL SAIF EDITORIAL DESIGN */}
 
-<section className="relative overflow-hidden bg-[#F3EFE6] text-[#3A332C]">
-
+<section className="relative overflow-hidden bg-[#ffffff] text-[#3A332C]">
+{/* F3EFE6 */}
   <div className="mx-auto grid max-w-[1400px] items-center gap-14 px-6 py-16 sm:px-10 lg:min-h-[720px] lg:grid-cols-2 lg:gap-16 lg:px-14 lg:py-20">
 
     {/* LEFT CONTENT */}
@@ -256,10 +256,10 @@ export default function HomePage() {
       <div className="absolute -right-3 -top-3 h-full w-full border border-[#B99A6B]/50 sm:-right-5 sm:-top-5" />
 
       {/* Room container */}
-      <div className="relative aspect-[4/4.2] w-full overflow-hidden bg-[#E6E3D3] sm:aspect-[5/4] lg:aspect-[4/5]">
-
+      <div className="relative aspect-[4/4.2] w-full overflow-hidden bg-[#e6e3d3] sm:aspect-[5/4] lg:aspect-[4/5]">
+{/* bg-[#E6E3D3] */}
         {/* WALL */}
-        <div className="absolute inset-0 bg-[#E6E3D3]" />
+        <div className="absolute inset-0 bg-[#ffc0c0]/30" />
 
         {/* Wall panel detail */}
         <div className="absolute left-[7%] top-0 h-[70%] w-[1px] bg-[#D4CFBD]/70" />
