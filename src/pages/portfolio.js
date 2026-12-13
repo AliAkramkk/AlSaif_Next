@@ -8,7 +8,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { FiArrowUpRight } from "react-icons/fi";
+import { FiArrowDown, FiArrowUpRight } from "react-icons/fi";
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -27,7 +27,7 @@ const Portfolio = () => {
   );
 
   const featuredProjects = Array.isArray(portfolio)
-    ? portfolio.slice(0, 4)
+    ? portfolio.slice(0, 6)
     : [];
 
   const selectedProjects = categoryData?.[selectedCategory] || [];
@@ -113,108 +113,217 @@ const Portfolio = () => {
             02. FEATURED PROJECTS
         ====================================== */}
 
-        <section className="bg-gradient-to-b from-[#f7f9fc] to-[#e6f0ec] px-5 py-20 sm:px-8 md:py-28 lg:px-14 md:m-10">
-          <div className="mx-auto max-w-[1500px]">
+       
+<section className="relative overflow-hidden bg-[#F4F2EC] px-5 py-20 sm:px-8 md:py-28 lg:px-14 md:m-10">
 
-            <div className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+  <div className="mx-auto max-w-[1500px]">
 
-              <div>
-                {/* <div className="mb-6 flex items-center gap-3">
-                  <span className="h-px w-10 bg-[#A18451]" />
+    {/* SECTION HEADER */}
+    <div className="mb-12 md:mb-16 flex flex-col justify-between gap-7 md:flex-row md:items-end">
 
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#8A7045]">
-                    Selected Projects
+      <div>
+        <div className="mb-5 flex items-center gap-3">
+          <span className="h-px w-9 bg-[#A18451]" />
+          <span className="text-[10px] uppercase tracking-[0.3em] text-[#A18451]">
+            Selected projects
+          </span>
+        </div>
+
+        <h2 className="font-serif text-4xl leading-[1.1] text-[#242321] sm:text-5xl md:text-7xl">
+          Our work,
+          <br className="hidden sm:block" />
+          <span className="italic text-[#A18451]">
+            in focus.
+          </span>
+        </h2>
+      </div>
+
+      <div className="max-w-sm md:pb-2">
+        <p className="text-sm leading-7 text-[#77756F]">
+          A collection of spaces shaped by thoughtful design,
+          technical expertise and precise execution.
+        </p>
+
+        <p className="mt-5 text-[10px] uppercase tracking-[0.2em] text-[#A18451]">
+          Design · Engineering · Execution
+        </p>
+      </div>
+    </div>
+
+    {featuredProjects.length > 0 ? (
+
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:gap-6">
+
+        {/* LARGE FEATURED PROJECT */}
+        {featuredProjects[0] && (
+          <motion.article
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.7 }}
+            className="group lg:col-span-8"
+          >
+            <div className="relative aspect-[4/3] overflow-hidden bg-[#DED8CC] sm:aspect-[16/10] lg:aspect-[1.35/1]">
+
+              <Image
+                src={featuredProjects[0].image}
+                alt={featuredProjects[0].title || "Featured Al Saif project"}
+                fill
+                sizes="(max-width: 1024px) 100vw, 67vw"
+                priority
+                className="object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.045]"
+              />
+
+              <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-black/10" />
+
+              <div className="absolute left-6 top-6 sm:left-9 sm:top-9">
+                <span className="border border-white/50 px-3 py-2 text-[9px] uppercase tracking-[0.22em] text-white backdrop-blur-sm">
+                  Featured project
+                </span>
+              </div>
+
+              <div className="absolute bottom-0 left-0 right-0 flex items-end justify-between gap-4 p-6 sm:p-9">
+
+                <div>
+                  <p className="mb-3 text-[9px] uppercase tracking-[0.25em] text-[#E5C994]">
+                    01 / FEATURED WORK
                   </p>
-                </div> */}
 
-                <h2 className="font-serif text-4xl text-[#242321] sm:text-5xl md:text-6xl">
-                  Our work,{" "}
-                  <span className=" text-[#A18451]">
-                    in focus.
-                  </span>
-                </h2>
+                  <h3 className="max-w-xl font-serif text-3xl leading-tight text-white sm:text-4xl md:text-5xl">
+                    {featuredProjects[0].title}
+                  </h3>
+                </div>
+
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-white/70 text-white transition-all duration-300 group-hover:border-[#C6A66D] group-hover:bg-[#C6A66D]">
+                  <FiArrowUpRight className="text-xl" />
+                </span>
+
               </div>
-
-              <p className="max-w-md text-sm leading-7 text-[#77756F]">
-                A closer look at spaces shaped through design thinking,
-                technical coordination and careful execution.
-              </p>
-
             </div>
+          </motion.article>
+        )}
 
-            {featuredProjects.length > 0 ? (
+        {/* TWO SECONDARY PROJECTS */}
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-4 lg:grid-cols-1">
 
-              <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-5">
+          {featuredProjects.slice(1, 3).map((project, index) => (
 
-                {featuredProjects.map((project, index) => (
+            <motion.article
+              key={project.id || index}
+              initial={{ opacity: 0, y: 25 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{ duration: 0.6, delay: index * 0.12 }}
+              className="group"
+            >
+              <div className="relative aspect-[4/3] overflow-hidden bg-[#DED8CC] lg:aspect-[1.65/1]">
 
-                  <motion.article
-                    key={project.id || index}
-                    initial={{ opacity: 0, y: 25 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.15 }}
-                    transition={{ duration: 0.55, delay: index * 0.08 }}
-                    className={
-                      index === 0
-                        ? "group lg:col-span-7"
-                        : "group lg:col-span-5"
-                    }
-                  >
+                <Image
+                  src={project.image}
+                  alt={project.title || "Al Saif project"}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 33vw"
+                  className="object-cover transition-transform duration-1000 group-hover:scale-[1.05]"
+                />
 
-                    <div
-                      className={`relative overflow-hidden bg-[#E4DED2] ${
-                        index === 0
-                          ? "aspect-[4/3] lg:aspect-[1.25/1]"
-                          : "aspect-[4/3]"
-                      }`}
-                    >
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
 
-                      <Image
-                        src={project.image}
-                        alt={project.title || "Al Saif project"}
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 60vw"
-                        className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                      />
+                <div className="absolute bottom-0 left-0 right-0 flex items-end justify-between gap-3 p-5 sm:p-6">
 
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/5 to-transparent opacity-90" />
+                  <div>
+                    <p className="mb-2 text-[9px] uppercase tracking-[0.2em] text-[#E5C994]">
+                      0{index + 2} / PROJECT
+                    </p>
 
-                      <div className="absolute bottom-0 left-0 right-0 flex items-end justify-between p-5 sm:p-7">
+                    <h3 className="font-serif text-2xl text-white sm:text-3xl">
+                      {project.title}
+                    </h3>
+                  </div>
 
-                        <div>
-                          <p className="mb-2 text-[9px] uppercase tracking-[0.2em] text-[#E2C995]">
-                            FEATURED WORK
-                          </p>
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/70 text-white transition-all group-hover:bg-[#C6A66D] group-hover:border-[#C6A66D]">
+                    <FiArrowUpRight />
+                  </span>
 
-                          <h3 className="font-serif text-2xl text-white sm:text-3xl">
-                            {project.title}
-                          </h3>
-                        </div>
-
-                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/70 text-white transition duration-300 group-hover:border-[#C6A66D] group-hover:bg-[#C6A66D] group-hover:text-white">
-                          <FiArrowUpRight className="text-xl" />
-                        </span>
-
-                      </div>
-                    </div>
-
-                  </motion.article>
-
-                ))}
-
+                </div>
               </div>
+            </motion.article>
 
-            ) : (
+          ))}
 
-              <p className="border border-[#DED8CD] bg-white p-8 text-sm text-[#77736B]">
-                Featured projects will appear here when project information
-                is added.
-              </p>
+        </div>
 
-            )}
+        {/* REMAINING PROJECTS */}
+        {featuredProjects.length > 3 && (
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-12 lg:grid-cols-3">
+
+            {featuredProjects.slice(3).map((project, index) => (
+
+              <motion.article
+                key={project.id || index}
+                initial={{ opacity: 0, y: 25 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+                className="group"
+              >
+                <div className="relative aspect-[5/3] overflow-hidden bg-[#DED8CC]">
+
+                  <Image
+                    src={project.image}
+                    alt={project.title || "Al Saif project"}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 33vw"
+                    className="object-cover transition-transform duration-1000 group-hover:scale-[1.05]"
+                  />
+
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+
+                  <div className="absolute bottom-0 left-0 right-0 flex items-end justify-between gap-3 p-5">
+
+                    <h3 className="font-serif text-2xl text-white">
+                      {project.title}
+                    </h3>
+
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/70 text-white transition-all group-hover:bg-[#C6A66D] group-hover:border-[#C6A66D]">
+                      <FiArrowUpRight />
+                    </span>
+
+                  </div>
+                </div>
+              </motion.article>
+
+            ))}
 
           </div>
-        </section>
+        )}
+
+      </div>
+
+    ) : (
+
+      <p className="border border-[#DED8CD] bg-white p-8 text-sm text-[#77736B]">
+        Featured projects will appear here when project information is added.
+      </p>
+
+    )}
+
+    {/* BOTTOM LINK */}
+    {/* <div className="mt-12 flex justify-end border-t border-[#DCD8CE] pt-7">
+      <Link
+        href=""
+        className="group inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.2em] text-[#35332D] transition-colors hover:text-[#A18451]"
+      >
+        Explore all projects
+
+        <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#CFC8BB] transition-all group-hover:border-[#A18451] group-hover:bg-[#A18451] group-hover:text-white">
+          <FiArrowDown />
+        </span>
+      </Link>
+    </div> */}
+
+  </div>
+</section>
+
 
 
         {/* ======================================

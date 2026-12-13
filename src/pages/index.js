@@ -160,7 +160,7 @@ export default function HomePage() {
 
 {/* HERO — AL SAIF EDITORIAL DESIGN */}
 
-<section className="relative overflow-hidden bg-[#ffffff] text-[#3A332C]">
+<section className="relative overflow-hidden bg-[#ffffff] text-[#3A332C] ">
 {/* F3EFE6 */}
   <div className="mx-auto grid max-w-[1400px] items-center gap-14 px-6 py-16 sm:px-10 lg:min-h-[720px] lg:grid-cols-2 lg:gap-16 lg:px-14 lg:py-20">
 
@@ -250,7 +250,7 @@ export default function HomePage() {
 
 
     {/* RIGHT — CSS ROOM SCENE */}
-    <div className="relative mt-3 w-full lg:mt-0">
+    <div className="relative mt-3 w-full lg:mt-16">
 
       {/* Decorative frame */}
       <div className="absolute -right-3 -top-3 h-full w-full border border-[#B99A6B]/50 sm:-right-5 sm:-top-5" />
@@ -317,12 +317,12 @@ export default function HomePage() {
         <div className="absolute bottom-[20%] right-[8%] h-[18%] w-[9%] rounded-[1cqw] bg-[#8C856F]" />
 
         {/* Coffee table */}
-        <div className="absolute bottom-[12%] left-[33%] h-[3%] w-[36%] rounded-full bg-[#756C5B]" />
 
-        <div className="absolute bottom-[12%] left-[37%] h-[9%] w-[2px] bg-[#685E4D]" />
+        {/* <div className="absolute bottom-[12%] left-[37%] h-[9%] w-[2px] bg-[#685E4D]" />
 
         <div className="absolute bottom-[12%] right-[37%] h-[9%] w-[2px] bg-[#685E4D]" />
 
+        <div className="absolute bottom-[12%] left-[33%] h-[3%] w-[36%] rounded-full bg-[#756C5B]" /> */}
         {/* Decorative plant */}
         <div className="absolute bottom-[32%] right-[7%] h-[15%] w-[2px] bg-[#74785D]" />
 

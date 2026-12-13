@@ -167,7 +167,11 @@ export const portfolio = [
     title: "Kindergarten",
     image: "/assets/k3.jpeg",
   },
-
+  {
+  id: 6,
+    title: "work space",
+    image: "/assets/tripwork3.jpeg", 
+  }
 ];
 
 export const portfolioDetail = [
