@@ -4,6 +4,7 @@ import { useRouter } from "next/router";
 import { FiInstagram, FiPlus, FiX } from "react-icons/fi";
 import { FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
 import logo from "../../public/assets/logo.png"
+import { site } from "@/config/site";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -53,8 +54,22 @@ const Navbar = () => {
         {/* Desktop Nav */}
         <div className="hidden md:flex justify-between">
           <div className="flex gap-4 text-xl">
-            <a href="#" className="hover:text-gray-500"><FiInstagram /></a>
-            <a href="#" className="hover:text-gray-500"><FaLinkedinIn /></a>
+           <a
+  href={site.instagram}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="hover:text-gray-500"
+>
+  <FiInstagram />
+</a>
+            <a
+  href={site.linkedin}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="hover:text-gray-500"
+>
+  <FaLinkedinIn />
+</a>
             <a onClick={handleClick} className="cursor-pointer">
               <FaWhatsapp className="hover:text-black transition-all animate-bounce" />
             </a>
